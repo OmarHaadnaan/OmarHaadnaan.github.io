@@ -177,7 +177,11 @@ header.solid{background:rgba(7,13,26,.88);backdrop-filter:blur(12px);box-shadow:
 /* AWARDS */
 .awards-band{background:var(--bg2);border-block:1px solid var(--line)}
 .top-award{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center;margin-bottom:56px}
-.top-award .img{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.8);transform:rotate(-2deg)}
+.award-pics{position:relative;padding:0 56px 86px 0}
+.grad-photo{position:relative;margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.grad-photo img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 30%}
+.grad-photo figcaption{position:absolute;left:14px;top:14px;padding:7px 12px;border-radius:999px;background:rgba(7,13,26,.82);backdrop-filter:blur(6px);color:var(--ink);font-size:13px;font-weight:600}
+.award-pics .img{position:absolute;right:0;bottom:0;width:42%;border-radius:16px;overflow:hidden;border:4px solid var(--bg2);box-shadow:0 24px 50px -18px rgba(0,0,0,.85);transform:rotate(4deg)}
 .medal{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);font-family:var(--head);font-weight:800;font-size:26px;margin-bottom:20px;border:1px solid rgba(245,185,66,.35)}
 .top-award h3{font-family:var(--head);font-size:clamp(28px,4vw,40px);color:var(--ink);line-height:1.1;margin-bottom:14px}
 .top-award p strong{color:var(--ink)}
@@ -208,7 +212,7 @@ footer{padding:36px 0;text-align:center;font-size:14px;color:var(--muted)}
   .p-grid,.more,.a-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stats-row{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .top-award .img{max-width:480px}
+  .award-pics{max-width:560px}
 }
 @media (max-width:760px){
   .menu-btn{display:flex}
@@ -225,5 +229,6 @@ footer{padding:36px 0;text-align:center;font-size:14px;color:var(--muted)}
   .chip{font-size:12.5px;padding:8px 10px}.chip .dot{width:30px;height:30px}
   .chip.a{left:-8px;bottom:40px}.chip.b{right:-8px;top:30px}
   .hero{padding-top:100px}
+  .award-pics{padding:0 28px 60px 0}.grad-photo figcaption{font-size:11.5px;left:10px;top:10px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
